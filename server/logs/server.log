@@ -1,0 +1,2 @@
+2025-09-13 11:33:34.393 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 11:33:34.448 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.

@@ -1,0 +1,115 @@
+2025-09-12 03:59:02.176 ERROR ru.ifmo.se.Server - FILE_PATH is not set; aborting start.
+2025-09-12 04:03:22.695 ERROR ru.ifmo.se.Server - FILE_PATH is not set; aborting start.
+2025-09-12 04:05:04.683 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:05:04.685 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:05:04.728 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:14:37.923 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-12 04:14:37.923 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:14:37.923 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:14:37.923 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-12 04:18:44.700 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:18:44.703 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:18:44.750 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:24:25.050 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:24:25.053 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:24:25.101 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:35:32.877 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:35:32.880 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:35:32.935 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:39:54.080 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:39:54.084 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:39:54.154 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:41:29.561 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:41:29.561 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:41:29.638 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:48:51.462 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:48:51.466 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:48:51.538 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:56:42.349 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:56:42.354 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:56:42.465 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 04:59:33.149 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 04:59:33.155 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 04:59:33.239 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 12:21:51.591 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 12:21:51.593 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 12:21:51.633 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 12:22:01.858 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 12:22:01.858 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-12 12:23:49.142 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: head (from request: HeadRequest)
+2025-09-12 12:23:49.142 DEBUG ru.ifmo.se.controller.Invoker - Command head executed successfully.
+2025-09-12 12:24:02.095 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-12 12:24:02.095 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.
+2025-09-12 12:26:17.014 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add (from request: AddRequest)
+2025-09-12 12:26:17.015 DEBUG ru.ifmo.se.controller.Invoker - Command add executed successfully.
+2025-09-12 12:48:06.450 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-12 12:48:06.465 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 12:48:06.465 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 12:48:06.465 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-12 13:00:13.913 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 13:00:13.915 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 13:00:13.961 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 13:01:54.731 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: update (from request: UpdateRequest)
+2025-09-12 13:01:54.731 DEBUG ru.ifmo.se.controller.Invoker - Command update executed successfully.
+2025-09-12 13:16:05.428 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-12 13:16:05.430 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 13:16:05.438 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 13:16:05.439 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-12 20:44:47.814 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 20:44:47.814 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 20:44:47.861 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 20:45:08.790 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 20:45:08.790 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-12 20:45:29.011 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-12 20:45:29.011 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-12 20:47:11.966 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-12 20:47:11.966 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-12 20:52:12.953 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-12 20:52:12.953 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 20:52:12.968 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 20:52:12.968 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-12 20:52:17.945 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-12 20:52:17.946 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 20:52:17.950 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\itmo_data\test.json
+2025-09-12 20:52:17.950 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-12 20:53:51.659 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 20:53:51.659 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 20:53:51.722 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 20:53:59.531 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-12 20:53:59.531 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-12 20:54:49.591 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 20:54:49.591 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-12 20:56:10.359 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add_if_max (from request: AddIfMaxRequest)
+2025-09-12 20:56:10.361 DEBUG ru.ifmo.se.controller.Invoker - Command add_if_max executed successfully.
+2025-09-12 20:56:38.441 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: print_field_descending_government (from request: PrintFieldDescendingGovernmentRequest)
+2025-09-12 20:56:38.444 DEBUG ru.ifmo.se.controller.Invoker - Command print_field_descending_government executed successfully.
+2025-09-12 20:58:27.139 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: filter_less_than_population_density (from request: FilterLessThanPopulationDensityRequest)
+2025-09-12 20:58:27.139 DEBUG ru.ifmo.se.controller.Invoker - Command filter_less_than_population_density executed successfully.
+2025-09-12 21:12:54.546 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 21:12:54.548 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 21:12:54.591 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 21:16:22.931 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 21:16:22.931 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-12 21:16:22.931 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 21:16:22.947 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-12 21:16:37.688 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: filter_less_than_population_density (from request: FilterLessThanPopulationDensityRequest)
+2025-09-12 21:16:37.690 DEBUG ru.ifmo.se.controller.Invoker - Command filter_less_than_population_density executed successfully.
+2025-09-12 21:39:30.793 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 21:39:30.796 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 21:39:30.851 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 21:39:40.592 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 21:39:40.593 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-12 21:39:51.228 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: filter_less_than_population_density (from request: FilterLessThanPopulationDensityRequest)
+2025-09-12 21:39:51.230 DEBUG ru.ifmo.se.controller.Invoker - Command filter_less_than_population_density executed successfully.
+2025-09-12 21:40:01.971 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: filter_less_than_population_density (from request: FilterLessThanPopulationDensityRequest)
+2025-09-12 21:40:01.971 DEBUG ru.ifmo.se.controller.Invoker - Command filter_less_than_population_density executed successfully.
+2025-09-12 21:40:38.505 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: print_field_descending_government (from request: PrintFieldDescendingGovernmentRequest)
+2025-09-12 21:40:38.507 DEBUG ru.ifmo.se.controller.Invoker - Command print_field_descending_government executed successfully.
+2025-09-12 21:40:58.129 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-12 21:40:58.130 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-12 21:41:05.089 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-12 21:41:05.089 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-12 22:55:29.380 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-12 22:55:29.381 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-12 22:55:40.442 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 22:55:40.442 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.

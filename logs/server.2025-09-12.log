@@ -1,0 +1,21 @@
+2025-09-12 00:03:39.793 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add (from request: AddRequest)
+2025-09-12 00:03:39.801 DEBUG ru.ifmo.se.controller.Invoker - Command add executed successfully.
+2025-09-12 00:03:42.820 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-12 00:03:42.823 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.
+2025-09-12 02:02:36.594 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-12 02:02:36.594 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-12 02:02:43.130 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: head (from request: HeadRequest)
+2025-09-12 02:02:43.130 DEBUG ru.ifmo.se.controller.Invoker - Command head executed successfully.
+2025-09-12 02:03:03.329 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: remove_head (from request: RemoveHeadRequest)
+2025-09-12 02:03:03.334 DEBUG ru.ifmo.se.controller.Invoker - Command remove_head executed successfully.
+2025-09-12 02:03:58.000 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-12 02:03:58.000 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.
+2025-09-12 02:07:03.433 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: update (from request: UpdateRequest)
+2025-09-12 02:07:03.437 DEBUG ru.ifmo.se.controller.Invoker - Command update executed successfully.
+2025-09-12 02:07:09.853 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-12 02:07:09.853 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.
+2025-09-12 02:27:01.771 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-12 02:27:01.775 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-12 02:27:01.815 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-12 02:27:09.920 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-12 02:27:09.922 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.

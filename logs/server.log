@@ -1,0 +1,82 @@
+2025-09-13 11:56:59.428 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 11:56:59.459 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-13 11:56:59.530 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 11:57:57.335 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add (from request: AddRequest)
+2025-09-13 11:57:57.336 DEBUG ru.ifmo.se.controller.Invoker - Command add executed successfully.
+2025-09-13 11:58:00.165 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 11:58:00.166 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-13 12:07:27.130 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-13 12:07:27.142 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:07:27.159 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:07:27.161 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-13 12:21:35.750 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:21:35.755 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:21:35.829 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:22:11.445 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 12:22:11.446 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-13 12:24:46.478 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:24:46.478 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:24:46.586 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:24:55.237 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 12:24:55.237 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-13 12:25:20.734 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-13 12:25:20.737 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:25:20.749 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:25:20.750 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-13 12:37:22.663 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:37:22.678 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:37:22.741 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:37:32.248 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 12:37:32.250 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-13 12:39:23.810 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add (from request: AddRequest)
+2025-09-13 12:39:23.810 DEBUG ru.ifmo.se.controller.Invoker - Command add executed successfully.
+2025-09-13 12:39:32.161 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 12:39:32.163 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-13 12:39:39.528 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-13 12:39:39.531 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.
+2025-09-13 12:39:44.561 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 12:39:44.562 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-13 12:40:04.932 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: help (from request: HelpRequest)
+2025-09-13 12:40:04.932 DEBUG ru.ifmo.se.controller.Invoker - Command help executed successfully.
+2025-09-13 12:40:58.318 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: info (from request: InfoRequest)
+2025-09-13 12:40:58.320 DEBUG ru.ifmo.se.controller.Invoker - Command info executed successfully.
+2025-09-13 12:43:25.137 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:43:25.142 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\Desktop\itmo-programming-labtest.json
+2025-09-13 12:43:25.219 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:43:55.212 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add (from request: AddRequest)
+2025-09-13 12:43:55.216 DEBUG ru.ifmo.se.controller.Invoker - Command add executed successfully.
+2025-09-13 12:44:01.559 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-13 12:44:01.567 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.
+2025-09-13 12:44:05.269 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-13 12:44:05.271 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\Desktop\itmo-programming-labtest.json
+2025-09-13 12:44:05.350 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\Desktop\itmo-programming-labtest.json
+2025-09-13 12:44:05.351 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-13 12:45:35.976 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:45:35.982 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\Desktop\itmo-programming-labtest.json
+2025-09-13 12:45:36.063 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:46:01.249 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add (from request: AddRequest)
+2025-09-13 12:46:01.249 DEBUG ru.ifmo.se.controller.Invoker - Command add executed successfully.
+2025-09-13 12:46:04.644 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: show (from request: ShowRequest)
+2025-09-13 12:46:04.647 DEBUG ru.ifmo.se.controller.Invoker - Command show executed successfully.
+2025-09-13 12:46:06.827 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-13 12:46:06.830 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\Desktop\itmo-programming-labtest.json
+2025-09-13 12:46:06.842 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\Desktop\itmo-programming-labtest.json
+2025-09-13 12:46:06.843 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.
+2025-09-13 12:48:20.072 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:48:20.076 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\Desktop\itmo-programming-lab\test.json
+2025-09-13 12:48:20.147 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:49:30.107 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:49:30.107 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\Desktop\itmo-programming-lab\test.json
+2025-09-13 12:49:30.185 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:49:51.238 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:49:51.243 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-13 12:49:51.317 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:53:41.388 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-13 12:53:41.393 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\Desktop\itmo-programming-lab\test.json
+2025-09-13 12:53:41.476 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-13 12:54:26.254 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: add (from request: AddRequest)
+2025-09-13 12:54:26.254 DEBUG ru.ifmo.se.controller.Invoker - Command add executed successfully.
+2025-09-13 12:54:29.088 DEBUG ru.ifmo.se.controller.Invoker - Dispatching command: exit (from request: ExitRequest)
+2025-09-13 12:54:29.091 INFO  r.i.s.c.c.modification.SaveCommand - Saving collection to C:\Users\Izbah\Desktop\itmo-programming-lab\test.json
+2025-09-13 12:54:29.106 INFO  r.i.s.c.c.modification.SaveCommand - Data successfully saved to C:\Users\Izbah\Desktop\itmo-programming-lab\test.json
+2025-09-13 12:54:29.107 DEBUG ru.ifmo.se.controller.Invoker - Command exit executed successfully.

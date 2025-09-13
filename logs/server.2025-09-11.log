@@ -1,0 +1,19 @@
+2025-09-11 23:13:43.931 ERROR ru.ifmo.se.Server - Invalid arguments. Expected 1 arg (port).
+2025-09-11 23:24:38.391 ERROR ru.ifmo.se.Server - Invalid arguments. Expected 1 arg (port).
+2025-09-11 23:34:46.222 ERROR ru.ifmo.se.Server - Invalid arguments. Expected 1 arg (port).
+2025-09-11 23:36:48.018 ERROR ru.ifmo.se.Server - Invalid arguments. Expected 1 arg (port).
+2025-09-11 23:37:46.754 ERROR ru.ifmo.se.Server - Invalid arguments. Expected 1 arg (port).
+2025-09-11 23:44:21.602 ERROR ru.ifmo.se.Server - Invalid arguments. Expected 1 arg (port).
+2025-09-11 23:53:53.311 ERROR ru.ifmo.se.Server - FILE_PATH is not set; aborting start.
+2025-09-11 23:54:34.183 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-11 23:54:34.183 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-11 23:54:34.233 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-11 23:56:32.140 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-11 23:56:32.140 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-11 23:56:32.189 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-11 23:58:16.717 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-11 23:58:16.720 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-11 23:58:16.764 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()
+2025-09-11 23:58:58.959 INFO  ru.ifmo.se.Server - Server starting on port 4004
+2025-09-11 23:58:58.959 INFO  ru.ifmo.se.Server - FILE_PATH = C:\Users\Izbah\itmo_data\test.json
+2025-09-11 23:58:59.009 INFO  ru.ifmo.se.Server - Delegating to ServerRunner.start()

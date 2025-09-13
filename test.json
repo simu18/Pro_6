@@ -1,0 +1,104 @@
+{
+  "databaseMetaData": {
+    "clazz": "java.util.LinkedList",
+    "localDateTime": "2025-09-07T04:52:53.0827631",
+    "size": 5
+  },
+  "list": [
+    {
+      "id": 2,
+      "name": "ae",
+      "coordinates": {
+        "x": 342,
+        "y": 324.0
+      },
+      "creationDate": "2025-09-07T00:00:00+03:00",
+      "area": 324,
+      "population": 234,
+      "metersAboveSeaLevel": 324,
+      "populationDensity": 324.0,
+      "agglomeration": 32,
+      "government": "ANARCHY",
+      "governor": {
+        "height": 342,
+        "birthday": "2001-01-01T00:00:00+03:00"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Check",
+      "coordinates": {
+        "x": 123,
+        "y": 321.0
+      },
+      "creationDate": "2025-09-12T12:26:17.015+03:00",
+      "area": 12234,
+      "population": 1700000,
+      "metersAboveSeaLevel": null,
+      "populationDensity": 1234.0,
+      "agglomeration": 0,
+      "government": "MONARCHY",
+      "governor": {
+        "height": 170,
+        "birthday": "2003-12-21T00:00:00+03:00"
+      }
+    },
+    {
+      "id": 1,
+      "name": "update",
+      "coordinates": {
+        "x": 123,
+        "y": 321.0
+      },
+      "creationDate": "2025-09-07T00:00:00+03:00",
+      "area": 0,
+      "population": 1234556,
+      "metersAboveSeaLevel": null,
+      "populationDensity": 1234.0,
+      "agglomeration": 0,
+      "government": "ARISTOCRACY",
+      "governor": {
+        "height": 1,
+        "birthday": "2003-12-21T00:00:00+03:00"
+      }
+    },
+    {
+      "id": 4,
+      "name": "ak",
+      "coordinates": {
+        "x": 2,
+        "y": 2.0
+      },
+      "creationDate": "2025-09-13T11:57:57.336+03:00",
+      "area": 2,
+      "population": 2,
+      "metersAboveSeaLevel": null,
+      "populationDensity": 3.0,
+      "agglomeration": 3,
+      "government": "ANARCHY",
+      "governor": {
+        "height": 2,
+        "birthday": "2002-01-04T00:00:00+03:00"
+      }
+    },
+    {
+      "id": 5,
+      "name": "final",
+      "coordinates": {
+        "x": 2,
+        "y": 2.0
+      },
+      "creationDate": "2025-09-13T12:54:26.254+03:00",
+      "area": 3,
+      "population": 3,
+      "metersAboveSeaLevel": 3,
+      "populationDensity": 1.0,
+      "agglomeration": 2,
+      "government": "ANARCHY",
+      "governor": {
+        "height": 2,
+        "birthday": "2008-01-01T00:00:00+03:00"
+      }
+    }
+  ]
+}
